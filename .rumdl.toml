@@ -1,0 +1,14 @@
+[global]
+# paragraphs are one line (MD013), alerts sit in adjacent blockquotes (MD028),
+# badges carry no alt text (MD045), relative links like ../../issues point at GitHub (MD057)
+disable = ["MD013", "MD028", "MD045", "MD057"]
+exclude = [
+  ".mise",
+  # written by release-please
+  "CHANGELOG.md",
+  "LICENSE",
+]
+
+# the support button is HTML
+[MD033]
+allowed-elements = ["a", "img"]

@@ -16,7 +16,7 @@ lint: ## lint the Dockerfile, shell and Markdown files
 	hadolint Dockerfile
 	shellcheck test/smoke.sh
 	gitleaks git
-	markdownlint-cli2 "**/*.md"
+	rumdl check .
 
 test: ## build the image for the host platform and run the smoke test
 	$(CONTAINER_ENGINE) build -t vchord-extension:test --build-arg VCHORD_VERSION=$(VCHORD_VERSION) .

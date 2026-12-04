@@ -1,7 +1,4 @@
 ---
-# node hooks use the mise-pinned node; nodeenv cannot parse the prerelease default
-default_language_version:
-  node: system
 repos:
   - repo: https://github.com/siderolabs/conform
     rev: v0.1.0-alpha.33
@@ -40,7 +37,12 @@ repos:
     rev: v1.7.12
     hooks:
       - id: actionlint
-  - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.2
+  # the linter pinned in mise.toml (one version source; make lint runs the same)
+  - repo: local
     hooks:
-      - id: markdownlint-cli2
+      - id: rumdl
+        name: rumdl
+        entry: mise exec -- rumdl check
+        language: system
+        types: [markdown]
+        exclude: ^CHANGELOG\.md$
