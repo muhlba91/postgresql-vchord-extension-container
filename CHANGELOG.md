@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.0.1](https://github.com/muhlba91/postgresql-vchord-extension-container/compare/v2.0.0...v2.0.1) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **deps:** update alpine docker tag to v3.25.0 ([02ce5ac](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/02ce5ac72da3faa09d48514090fef3674c4c9ccb))
+* **deps:** update alpine:3.25.0 docker digest to 6944791 ([4c2a01a](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/4c2a01afa2bf2f3e2ddb48e753f325f014af5be1))
+* **deps:** update dependency rumdl to v0.3.11 ([1dd2ee8](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/1dd2ee8fef0d0d586e26a2e99b581bb5c5098362))
+* **deps:** update dependency shellcheck to v0.12.0 ([d57a7ba](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/d57a7ba7fa7a6072b6324cf8a81f2c8119665ccb))
+* **deps:** update dependency uv to v0.13.10 ([268d7cb](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/268d7cbbfc0ffa68ccaaf91389cec2273477577f))
+* **deps:** update dependency uv to v0.13.12 ([9dc16e3](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/9dc16e3ed69e943e6cf3216d68e732369e039381))
+* **deps:** update dependency uv to v0.13.13 ([ff47048](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/ff47048acd931cfa7c27378cd6574b8088eb85a9))
+* **deps:** update jdx/mise-action action to v5.4.0 ([bed6cf6](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/bed6cf69106b3bb8d8815bf9f1b3047cb00d4dc2))
+* **deps:** update jdx/mise-action action to v5.5.0 ([e023b8d](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/e023b8dffae0f57196f3ad7c18bf692096e29bdf))
+* **deps:** update node.js to v26.14.0 ([a6ea44a](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/a6ea44a493c1bf783c002f7f09f52ffd24262dd3))
+* **deps:** update rvben/rumdl action to v0.3.11 ([404b235](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/404b2355a9fd68958194138c8d470136628abb5c))
+* **deps:** update step-security/harden-runner action to v2.24.0 ([ed2528b](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/ed2528be1714eb35d0594681e069542c98e9c43e))
+* replace markdownlint with rumdl ([4c9cefc](https://github.com/muhlba91/postgresql-vchord-extension-container/commit/4c9cefcebc77e6a06f7727d72189448509d4be46))
+
 ## [2.0.0](https://github.com/muhlba91/postgresql-vchord-extension-container/compare/v1.1.0...v2.0.0) (2026-11-24)
 
 
